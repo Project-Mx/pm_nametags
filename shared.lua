@@ -1,0 +1,1 @@
+STREAM_DISTANCE = 6.0 
